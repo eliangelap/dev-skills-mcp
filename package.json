@@ -1,0 +1,24 @@
+{
+  "name": "dev-skills-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Public software quality tools for Dev Skills",
+  "type": "module",
+  "engines": {
+    "node": ">=24.22.1 <25"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check-types": "tsc --noEmit -p tsconfig.json",
+    "test": "npm run build && node --test 'dist/**/__test__/*.spec.js'",
+    "start": "node dist/server/main.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "typescript": "5.9.3"
+  }
+}
